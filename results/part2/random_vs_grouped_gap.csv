@@ -1,0 +1,5 @@
+model,random_MAE,grouped_MAE,diff_mean,diff_sd,pct_mean,n_reps_positive
+ExtraTrees,0.4055,0.4312,0.0257,0.0042,6.3378,5
+HistGB,0.417,0.4319,0.0149,0.0063,3.5762,5
+Mean baseline,1.1434,1.1436,0.0002,0.0004,0.0136,4
+Ridge (clipped),0.7202,0.7267,0.0066,0.0026,0.9157,5

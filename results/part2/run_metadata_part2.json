@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "versions": {
+    "scikit-learn": "1.6.1",
+    "matminer": "0.10.1",
+    "pymatgen": "2026.10.24",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  },
+  "n_compounds": 4604,
+  "n_features": 132,
+  "reps": 5,
+  "best_point_model_section4": "Two-stage (hard gate)"
+}
