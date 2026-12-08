@@ -1,0 +1,4 @@
+version,n_elements,median_delta,n_sig_worse,n_sig_better
+A_full,24,0.09,19,0
+B_suspect_zeros_removed,24,0.065,13,1
+C_nonzero_only,17,0.106,14,0

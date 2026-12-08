@@ -1,0 +1,11 @@
+fold,model,MAE,n_train,n_test,splits
+0,HistGB + Magpie,0.38832448988269036,3683,921,official (matbench package)
+0,Mean baseline,1.096468004680365,3683,921,official (matbench package)
+1,HistGB + Magpie,0.4090993787235311,3683,921,official (matbench package)
+1,Mean baseline,1.1922119265587139,3683,921,official (matbench package)
+2,HistGB + Magpie,0.456962183564637,3683,921,official (matbench package)
+2,Mean baseline,1.1526881705214234,3683,921,official (matbench package)
+3,HistGB + Magpie,0.4083638036785582,3683,921,official (matbench package)
+3,Mean baseline,1.1445202551972367,3683,921,official (matbench package)
+4,HistGB + Magpie,0.4222138056570394,3684,920,official (matbench package)
+4,Mean baseline,1.131746447623094,3684,920,official (matbench package)
