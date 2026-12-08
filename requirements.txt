@@ -1,7 +1,0 @@
-# versions recorded in your Colab runs (run_metadata files)
-scikit-learn==1.6.1
-matminer==0.10.1
-pymatgen==2026.10.24
-numpy==2.4.6
-pandas==2.2.3
-# also used: matplotlib, scipy, shap (Part 1 only)
