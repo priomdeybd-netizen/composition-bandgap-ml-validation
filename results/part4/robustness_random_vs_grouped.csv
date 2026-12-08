@@ -1,4 +1,0 @@
-version,random_MAE,grouped_MAE,diff_mean,diff_sd,pct_mean,reps_grouped_worse
-A_full,0.417,0.4319,0.0149,0.0063,3.5762,5
-B_suspect_zeros_removed,0.316,0.3268,0.0107,0.0059,3.3966,5
-C_nonzero_only,0.4059,0.4336,0.0277,0.0101,6.8374,5

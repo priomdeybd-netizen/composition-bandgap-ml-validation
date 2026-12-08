@@ -1,7 +1,0 @@
-variant,dMAE_vs_single_mean,dMAE_sd,dRMSE_vs_single_mean,dRMSE_sd,reps_MAE_better,reps_RMSE_better
-Soft gate,-0.0547,0.0061,-0.0139,0.0118,5,5
-Hard gate t=0.3,-0.0446,0.0075,0.1089,0.0119,5,0
-Hard gate t=0.4,-0.0633,0.0103,0.0805,0.0185,5,0
-Hard gate t=0.5,-0.0732,0.0094,0.0656,0.0152,5,0
-Hard gate t=0.6,-0.0798,0.0111,0.0629,0.0289,5,0
-Hard gate t=0.7,-0.0751,0.0078,0.0809,0.0216,5,0

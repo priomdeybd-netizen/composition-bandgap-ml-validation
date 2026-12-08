@@ -1,4 +1,0 @@
-model,MAE,RMSE,R2,MAE_metals,MAE_nonmetals
-Single HistGB,0.4331,0.806,0.6888,0.3169,0.5652
-Two-stage (hard gate),0.346,0.8586,0.6468,0.1884,0.5252
-Two-stage (soft gate),0.3685,0.7789,0.7094,0.2349,0.5205
